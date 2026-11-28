@@ -1,4 +1,4 @@
-![Kenver · Software engineering](./kenver-banner.jpg)
+![Kenver · Engineering student at RVCE](./kenver-banner.jpg)
 
 I’m an engineering student at RV College of Engineering in Bengaluru, interested in full-stack software engineering internships. I also run FBPITCH, a football jersey business in Kuwait. Building its storefront taught me how a small detail, like keeping two different names on two otherwise identical shirts, can shape an entire order.
 
